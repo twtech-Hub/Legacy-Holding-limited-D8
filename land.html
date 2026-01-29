@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Land Projects | Legacy Holdings</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;400;500;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        legacy: { blue: '#0f2c59', gold: '#c5a059', light: '#f4f7f6', gray: '#4b5563' }
+                    },
+                    fontFamily: { sans: ['"DM Sans"', 'sans-serif'], serif: ['"Playfair Display"', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        .property-card { transition: all 0.4s ease; }
+        .property-card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px -10px rgba(15, 44, 89, 0.15); }
+    </style>
+</head>
+<body class="text-legacy-gray antialiased bg-gray-50">
+
+    <div class="bg-white text-xs py-3 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-2">
+            <div class="flex gap-6 text-legacy-blue font-bold tracking-wide">
+                <span><i class="fa-solid fa-phone mr-2"></i>+880 9612-555555</span>
+                <span><i class="fa-solid fa-location-dot mr-2"></i>Gulshan Avenue, Dhaka</span>
+            </div>
+            <div class="flex gap-4">
+                <span class="text-gray-500">REHAB Member #1102</span>
+                <span class="text-gray-300">|</span>
+                <span class="text-gray-500">RAJUK Enlisted</span>
+            </div>
+        </div>
+    </div>
+
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-24 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-legacy-blue text-white flex items-center justify-center font-serif text-xl font-bold rounded-sm">L</div>
+                <div>
+                    <h1 class="font-serif text-2xl font-bold text-legacy-blue tracking-tight uppercase leading-none">Legacy</h1>
+                    <p class="text-[10px] uppercase tracking-[0.3em] text-legacy-gold">Holdings Ltd.</p>
+                </div>
+            </a>
+
+            <div class="hidden md:flex items-center gap-10 font-medium text-sm uppercase tracking-wider text-legacy-blue">
+                <a href="index.html" class="hover:text-legacy-gold transition">Home</a>
+                <a href="apartments.html" class="hover:text-legacy-gold transition">Apartments</a>
+                <a href="commercial.html" class="hover:text-legacy-gold transition">Commercial</a>
+                <a href="land.html" class="font-bold text-legacy-gold">Land Projects</a>
+                <a href="nrb.html" class="hover:text-legacy-gold transition">NRB Services</a>
+            </div>
+
+            <a href="contact.html" class="bg-legacy-blue text-white px-6 py-3 text-xs font-bold uppercase tracking-widest hover:bg-legacy-gold transition hidden md:block">Contact Us</a>
+        </div>
+    </nav>
+
+    <header class="relative bg-legacy-blue text-white py-24 px-6 text-center">
+        <div class="absolute inset-0 overflow-hidden opacity-40">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=2000" class="w-full h-full object-cover">
+        </div>
+        <div class="relative z-10 max-w-4xl mx-auto">
+            <p class="text-legacy-gold font-bold uppercase tracking-[0.2em] text-xs mb-4">Strategic Investment</p>
+            <h1 class="font-serif text-4xl md:text-5xl font-bold mb-4">Secure Your Piece of Earth</h1>
+            <p class="text-gray-200 font-light max-w-xl mx-auto">Premium plots in Purbachal and Jolshiri Abashon. Rajuk approved, litigation-free, and ready for immediate registration.</p>
+        </div>
+    </header>
+
+    <section class="bg-white py-16 px-6 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl text-legacy-blue">Why Invest in Land?</h2>
+                <div class="w-16 h-px bg-legacy-gold mx-auto mt-4"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-6 bg-gray-50 rounded-sm">
+                    <div class="w-16 h-16 bg-legacy-blue rounded-full flex items-center justify-center text-white mx-auto mb-4 text-2xl">
+                        <i class="fa-solid fa-file-signature"></i>
+                    </div>
+                    <h3 class="font-bold text-legacy-blue uppercase tracking-widest text-sm mb-2">Hassle-Free Papers</h3>
+                    <p class="text-sm text-gray-500">We hand over complete paperwork including CS, SA, RS, and Mutation details before you sign.</p>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-sm">
+                    <div class="w-16 h-16 bg-legacy-blue rounded-full flex items-center justify-center text-white mx-auto mb-4 text-2xl">
+                        <i class="fa-solid fa-arrow-trend-up"></i>
+                    </div>
+                    <h3 class="font-bold text-legacy-blue uppercase tracking-widest text-sm mb-2">High Appreciation</h3>
+                    <p class="text-sm text-gray-500">Land prices in Purbachal have grown by 150% in the last 5 years. Secure your future asset now.</p>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-sm">
+                    <div class="w-16 h-16 bg-legacy-blue rounded-full flex items-center justify-center text-white mx-auto mb-4 text-2xl">
+                        <i class="fa-solid fa-road"></i>
+                    </div>
+                    <h3 class="font-bold text-legacy-blue uppercase tracking-widest text-sm mb-2">Strategic Location</h3>
+                    <p class="text-sm text-gray-500">All our projects are adjacent to 300ft Expressway or Metro Rail stations for easy connectivity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-6">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="font-serif text-3xl text-legacy-blue mb-10 border-l-4 border-legacy-gold pl-4">Current Projects</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+                <div class="property-card bg-white rounded-sm overflow-hidden border border-gray-100 group">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1516156008625-3a9d6067fab5?q=80&w=800" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                        <div class="absolute top-4 left-4 bg-legacy-blue text-white px-3 py-1 text-[10px] font-bold uppercase tracking-widest">Rajuk Approved</div>
+                    </div>
+                    <div class="p-8">
+                        <p class="text-xs text-legacy-gold font-bold uppercase tracking-widest mb-2">Purbachal Sector 4</p>
+                        <h3 class="font-serif text-2xl text-legacy-blue mb-4 group-hover:text-legacy-gold transition">Legacy Green City</h3>
+                        <div class="flex justify-between text-gray-500 text-sm mb-6 border-b border-gray-100 pb-6">
+                            <span class="flex items-center gap-2"><i class="fa-solid fa-maximize"></i> 5 Katha</span>
+                            <span class="flex items-center gap-2"><i class="fa-solid fa-road"></i> 60ft Road</span>
+                            <span class="flex items-center gap-2"><i class="fa-solid fa-compass"></i> South Facing</span>
+                        </div>
+                        <a href="contact.html" class="block text-center w-full border border-legacy-blue text-legacy-blue py-3 text-xs font-bold uppercase tracking-widest hover:bg-legacy-blue hover:text-white transition">Get Price List</a>
+                    </div>
+                </div>
+
+                <div class="property-card bg-white rounded-sm overflow-hidden border border-gray-100 group">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1628744876497-eb30460be9f6?q=80&w=800" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                        <div class="absolute top-4 left-4 bg-legacy-gold text-white px-3 py-1 text-[10px] font-bold uppercase tracking-widest">Army Adjacent</div>
+                    </div>
+                    <div class="p-8">
+                        <p class="text-xs text-legacy-gold font-bold uppercase tracking-widest mb-2">Near Jolshiri</p>
+                        <h3 class="font-serif text-2xl text-legacy-blue mb-4 group-hover:text-legacy-gold transition">Riverview Enclave</h3>
+                        <div class="flex justify-between text-gray-500 text-sm mb-6 border-b border-gray-100 pb-6">
+                            <span class="flex items-center gap-2"><i class="fa-solid fa-maximize"></i> 3 Katha</span>
+                            <span class="flex items-center gap-2"><i class="fa-solid fa-water"></i> Lake View</span>
+                            <span class="flex items-center gap-2"><i class="fa-solid fa-shield-halved"></i> Secured</span>
+                        </div>
+                        <a href="contact.html" class="block text-center w-full border border-legacy-blue text-legacy-blue py-3 text-xs font-bold uppercase tracking-widest hover:bg-legacy-blue hover:text-white transition">Schedule Visit</a>
+                    </div>
+                </div>
+
+                <div class="property-card bg-white rounded-sm overflow-hidden border border-gray-100 group">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=800" class="w-full h-full object-cover transition duration-700 group-hover:scale-110">
+                        <div class="absolute top-4 left-4 bg-legacy-blue text-white px-3 py-1 text-[10px] font-bold uppercase tracking-widest">Investment</div>
+                    </div>
+                    <div class="p-8">
+                        <p class="text-xs text-legacy-gold font-bold uppercase tracking-widest mb-2">Dhaka-Mawa Hwy</p>
+                        <h3 class="font-serif text-2xl text-legacy-blue mb-4 group-hover:text-legacy-gold transition">South Town Plot</h3>
+                        <div class="flex justify-between text-gray-500 text-sm mb-6 border-b border-gray-100 pb-6">
+                            <span class="flex items-center gap-2"><i class="fa-solid fa-maximize"></i> 10 Katha</span>
+                            <span class="flex items-center gap-2"><i class="fa-solid fa-road"></i> Highway Side</span>
+                            <span class="flex items-center gap-2"><i class="fa-solid fa-file-contract"></i> Ready</span>
+                        </div>
+                        <a href="contact.html" class="block text-center w-full border border-legacy-blue text-legacy-blue py-3 text-xs font-bold uppercase tracking-widest hover:bg-legacy-blue hover:text-white transition">Inquire Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-legacy-light py-20 px-6">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="font-serif text-3xl text-legacy-blue mb-6">Experience the Location</h2>
+            <p class="text-gray-500 mb-10 max-w-2xl mx-auto">Seeing is believing. We provide complimentary transport from Gulshan for site visits every Friday and Saturday.</p>
+            <div class="bg-white p-2 inline-block shadow-lg rounded-sm transform rotate-1 hover:rotate-0 transition duration-500">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14602.700345091516!2d90.4798226!3d23.7946979!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c8c4c322649b%3A0x6b0432243d47d4e4!2sPurbachal%20New%20Town%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1689654123456!5m2!1sen!2sbd" width="600" height="350" style="border:0;" allowfullscreen="" loading="lazy" class="w-full max-w-[800px]"></iframe>
+            </div>
+            <div class="mt-10">
+                <a href="contact.html" class="bg-legacy-blue text-white px-8 py-4 text-xs font-bold uppercase tracking-widest hover:bg-legacy-gold transition inline-block">Book a Site Visit</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-legacy-blue text-white pt-20 pb-8">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12 border-b border-white/10 pb-12 mb-8">
+            <div>
+                <a href="#" class="flex items-center gap-2 mb-6">
+                    <div class="w-8 h-8 bg-white text-legacy-blue flex items-center justify-center font-serif font-bold rounded-sm">L</div>
+                    <span class="font-serif text-xl font-bold uppercase">Legacy</span>
+                </a>
+                <p class="text-gray-400 text-sm leading-relaxed">Setting the standard for luxury real estate in Bangladesh since 2005.</p>
+            </div>
+            <div>
+                <h4 class="font-bold text-xs uppercase tracking-widest text-legacy-gold mb-6">Head Office</h4>
+                <p class="text-gray-400 text-sm mb-2">Legacy Tower (Level 12)</p>
+                <p class="text-gray-400 text-sm mb-2">34 Gulshan Avenue, Dhaka-1212</p>
+            </div>
+            <div>
+                <h4 class="font-bold text-xs uppercase tracking-widest text-legacy-gold mb-6">Quick Links</h4>
+                <ul class="space-y-3 text-sm text-gray-400">
+                    <li><a href="apartments.html" class="hover:text-white">Apartments</a></li>
+                    <li><a href="commercial.html" class="hover:text-white">Commercial</a></li>
+                    <li><a href="land.html" class="text-white font-bold">Land Projects</a></li>
+                    <li><a href="nrb.html" class="hover:text-white">NRB Services</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-xs uppercase tracking-widest text-legacy-gold mb-6">Connect</h4>
+                <div class="flex gap-4 mb-6">
+                    <a href="#" class="w-8 h-8 border border-white/20 flex items-center justify-center rounded-full hover:bg-white hover:text-legacy-blue"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-8 h-8 border border-white/20 flex items-center justify-center rounded-full hover:bg-white hover:text-legacy-blue"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+                <p class="text-xs text-gray-500">info@legacyholdings.com.bd</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 text-center text-xs text-gray-500 uppercase tracking-widest">
+            <p>&copy; 2026 Legacy Holdings Ltd. Member of REHAB & BLDA.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
